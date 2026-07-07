@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AWS Cloud Architecture Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>AWS Cloud Infrastructure Lab</h1>
+        <p>Static Website Hosted on Amazon S3</p>
+    </header>
+
+    <div class="container">
+        
+        <div class="card">
+            <h2>Deployment Status <span class="status-badge">Active</span></h2>
+            <p>This static web application is currently being served directly from an <strong>Amazon S3 Bucket</strong> using decoupled HTML structure and CSS presentation layers.</p>
+        </div>
+
+        <div class="card">
+            <h2>Architectural Highlights</h2>
+            <p>This deployment demonstrates high availability, low-overhead hosting. By leveraging Amazon S3's global infrastructure, content is delivered reliably without managing underlying server instances for the frontend.</p>
+            
+            <ul class="tech-list">
+                <li><strong>index.html:</strong> Handles core semantic layout and document object structure.</li>
+                <li><strong>style.css:</strong> Contains modern layout styling, typography, and theme definitions.</li>
+            </ul>
+        </div>
+
+        <div class="card interactive-zone">
+            <h2>CSS Interactivity Test</h2>
+            <p>Hover over or click the element below to verify that your external stylesheet (`style.css`) has loaded successfully from the S3 bucket.</p>
+            <div class="test-box">Style Asset Active</div>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>Cloud Architecture Project &copy; 2026 | S3 Static Hosting Demonstration</p>
+    </footer>
+
+</body>
+</html>
